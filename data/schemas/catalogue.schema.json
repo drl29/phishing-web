@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Catalogue of phishing signals",
+  "type": "object",
+  "required": [
+    "version",
+    "signals"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "signals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/signal"
+      }
+    }
+  },
+  "definitions": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "short_explanation",
+        "explanation",
+        "example",
+        "recommendation",
+        "limitations",
+        "detects",
+        "does_not_detect",
+        "known_false_positives",
+        "known_false_negatives",
+        "rules"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "name": {
+          "$ref": "#/definitions/text"
+        },
+        "short_explanation": {
+          "$ref": "#/definitions/text"
+        },
+        "explanation": {
+          "$ref": "#/definitions/text"
+        },
+        "example": {
+          "$ref": "#/definitions/text"
+        },
+        "recommendation": {
+          "$ref": "#/definitions/text"
+        },
+        "limitations": {
+          "$ref": "#/definitions/text"
+        },
+        "detects": {
+          "$ref": "#/definitions/text"
+        },
+        "does_not_detect": {
+          "$ref": "#/definitions/text"
+        },
+        "known_false_positives": {
+          "$ref": "#/definitions/text"
+        },
+        "known_false_negatives": {
+          "$ref": "#/definitions/text"
+        },
+        "rules": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/rule"
+          }
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "patterns"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "type": {
+          "enum": [
+            "keyword",
+            "regex",
+            "url"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "patterns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "max_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unless_before": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

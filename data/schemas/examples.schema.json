@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Example emails and their annotations",
+  "type": "object",
+  "required": ["version", "emails", "annotations"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "emails": { "type": "array", "items": { "$ref": "#/definitions/email" } },
+    "annotations": { "type": "array", "items": { "$ref": "#/definitions/annotation" } }
+  },
+  "definitions": {
+    "email": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "subject", "sender", "body", "label", "set", "source"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "subject": { "type": "string" },
+        "sender": { "type": "string" },
+        "body": { "type": "string", "minLength": 1 },
+        "label": { "enum": ["phishing", "legitimate", "ambiguous"] },
+        "set": { "enum": ["development", "quiz", "evaluation"] },
+        "quiz_order": { "type": "integer", "minimum": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "feedback": { "type": "string", "minLength": 1 }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["email_id", "signal_id", "start", "end"],
+      "properties": {
+        "email_id": { "type": "string" },
+        "signal_id": { "type": "string" },
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

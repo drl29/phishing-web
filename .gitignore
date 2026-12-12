@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Documentation
+/docs/

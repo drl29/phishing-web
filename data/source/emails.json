@@ -1,0 +1,213 @@
+{
+  "emails": [
+    {
+      "id": "q01",
+      "set": "quiz",
+      "quiz_order": 1,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (caso del 08-09-2025): https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/informacion-casos-phishing/2025.html",
+      "sender": "Agencia Tributaria <avisos@gestion-clinica-loire.fr>",
+      "subject": "NOTIFICACIÓN OFICIAL: Reembolso de impuestos aprobado",
+      "body": "[[generic_greeting|Estimado contribuyente]]:\n\nTras revisar su expediente fiscal, [[unexpected_money|ha sido calificado para recibir un reembolso de impuestos por un importe de 1.245,67 euros]].\n\nPara recibir el ingreso, [[sensitive_data|confirme sus datos bancarios]] en el siguiente formulario:\n\n[[suspicious_link|www.agenciatributaria-reembolsos.top]]\n\nAgencia Estatal de Administración Tributaria",
+      "feedback": "Fíjese en el remitente: termina en gestion-clinica-loire.fr, no en agenciatributaria.gob.es. Además, Hacienda no le pide sus datos bancarios en un formulario enlazado en un correo. Si espera una devolución, consúltela entrando usted mismo en la sede de la Agencia Tributaria."
+    },
+    {
+      "id": "q02",
+      "set": "quiz",
+      "quiz_order": 2,
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "ING <ing@ing.es>",
+      "subject": "Has recibido una transferencia",
+      "body": "Carmen, ¡transferencia recibida!\n\n¡Hola! La transferencia de 25,00 € realizada por Antonio ya está en tu cuenta.\n\nEn tu app, como siempre, podrás ver el detalle de este o de cualquier movimiento.\n\nQue tengas un buen día,\nEl equipo de ING\n\nIMPORTANTE: No respondas a este correo. Recuerda que en ING nunca te pediremos por email que nos envíes tus claves.",
+      "feedback": "El correo solo le avisa de un ingreso: no le pide datos, no le mete prisa y le recuerda que el banco nunca pide claves por correo. Aun así, la forma más segura de comprobarlo es abrir la aplicación de su banco."
+    },
+    {
+      "id": "q03",
+      "set": "quiz",
+      "quiz_order": 3,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de Correos, 1,79 €): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "Correos <entregas@correos-envios-es.xyz>",
+      "subject": "Su paquete no ha podido ser entregado",
+      "body": "[[generic_greeting|Estimado cliente]]:\n\nNo hemos podido entregar su paquete porque faltan los gastos de envío. [[unexpected_money|Pague 1,79 € de gastos de envío]] y confirme su dirección completa para recibirlo.\n\n[[urgency|Si no lo hace en 48 horas, el paquete será devuelto]] al remitente.\n\nProgramar la entrega: [[suspicious_link|www.correos-envios-es.xyz/pago]]\n\nCorreos",
+      "feedback": "Correos no le pide por correo electrónico que pague una pequeña cantidad. Los 1,79 € son un gancho para conseguir los datos de su tarjeta, y el enlace no lleva a correos.es. Si espera un paquete, consulte el envío en la página oficial de Correos."
+    },
+    {
+      "id": "q04",
+      "set": "quiz",
+      "quiz_order": 4,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de Banco Santander, reembolso de 267,89 €): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "Banco Santander <clientes@santander-avisos.click>",
+      "subject": "Tiene un reembolso pendiente",
+      "body": "[[generic_greeting|Estimado cliente]]:\n\nLe informamos de que [[unexpected_money|tiene un reembolso de 267,89 euros]] pendiente de abonar en su cuenta.\n\nPara recibirlo, haga clic en el enlace de abajo y [[sensitive_data|verifique su cuenta introduciendo su clave de acceso y el código SMS]] que recibirá.\n\n[[suspicious_link|https://santander-avisos.click/verificar]]\n\nGracias por confiar en nosotros.",
+      "feedback": "Le piden la clave y el código SMS para «darle» dinero. Ningún banco necesita esos datos para hacerle un ingreso, y con ellos los estafadores pueden entrar en su cuenta. Fíjese también en el remitente: termina en .click."
+    },
+    {
+      "id": "q05",
+      "set": "quiz",
+      "quiz_order": 5,
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Amazon.es <devolucion@amazon.es>",
+      "subject": "Tu reembolso de Zapatillas deportivas...",
+      "body": "Hola, Carmen:\n\nLa emisión del reembolso va con retraso. No te preocupes. Estamos trabajando en ello. Tu reembolso estará disponible pronto.\n\nResumen de la devolución\nN.º de pedido 000-0000000-0000000\nReembolso total 34,19 €\n\nHemos reembolsado 34,19 € a tu tarjeta que termina en 0000.\n\nEste correo electrónico se ha enviado desde una dirección de notificación que no puede aceptar mensajes entrantes. No respondas a este mensaje.\n\nAmazon.es",
+      "feedback": "Habla de dinero, pero de una devolución que usted pidió, y no le pide ningún dato. Si no recuerda haber devuelto nada, desconfíe. Ante la duda, entre usted mismo en la página de la tienda y mire sus pedidos."
+    },
+    {
+      "id": "q06",
+      "set": "quiz",
+      "quiz_order": 6,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de la DGT, multa no pagada): https://maldita.es/malditobulo/20210406/correos-electronicos-dgt-y-te-alertan-multa-no-pagada/",
+      "sender": "DGT <notificaciones@sede-dgt-multas.top>",
+      "subject": "Aviso: multa no pagada",
+      "body": "[[generic_greeting|Estimado usuario]]:\n\nHemos detectado en nuestro sistema una multa de tráfico no pagada a su nombre.\n\n[[urgency|Dispone de un plazo de 24 horas para abonarla. De lo contrario, se aplicará un recargo]] del 50 %.\n\nConsulte y pague su multa aquí:\n[[suspicious_link|www.sede-dgt-multas.top/consulta]]\n\nDirección General de Tráfico",
+      "feedback": "La DGT no comunica las multas por correo electrónico: llegan por carta certificada o a su buzón electrónico oficial. El plazo de 24 horas es para que pague sin pensar. Si tiene dudas, consulte sus multas en la sede de la DGT."
+    },
+    {
+      "id": "q07",
+      "set": "quiz",
+      "quiz_order": 7,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (caso del 11-03-2026): https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/informacion-casos-phishing/2026.html",
+      "sender": "Notificaciones DEHú <noreply-dehu@correo-gob.es.info>",
+      "subject": "Envío: Aviso de cortesía de una nueva notificación electrónica",
+      "body": "Buenos días:\n\nLe informamos de que está disponible una nueva notificación electrónica a su nombre.\n\nÓrgano emisor: Agencia Tributaria\nAsunto: notificación de factura electrónica\n\nPuede consultar el contenido de la notificación en el siguiente enlace:\n\n[[suspicious_link|http://203.0.113.25/dehu/notificacion]]\n\nEste es un mensaje automático. No responda a este correo.",
+      "feedback": "El correo no le mete prisa ni le pide dinero. La pista está en la dirección del enlace, que empieza con varios números separados por puntos. Si recibe un aviso así, abra por su cuenta la página oficial para ver si tiene alguna notificación pendiente."
+    },
+    {
+      "id": "q08",
+      "set": "quiz",
+      "quiz_order": 8,
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "GLS Spain <no-reply@gls-spain.com>",
+      "subject": "Oops! Tu envío no se ha podido entregar por Dirección Incorrecta",
+      "body": "¡Hola, Antonio!\n\nTu pedido de ZARA con n.º de seguimiento GLS 0000000000 no te lo hemos podido entregar por DIRECCIÓN INCORRECTA.\n\nSi no vas a estar en casa, te lo hacemos fácil. Puedes recoger tu envío en un punto de recogida cercano.\n\nSigue tu envío o elige una entrega alternativa en el siguiente enlace:\nhttps://mygls.gls-spain.es/e/0000000000\n\nEsto es un correo automático. Por favor, no respondas al mismo.",
+      "feedback": "Se parece a los fraudes de paquetería, pero nombra la tienda donde usted compró, no le pide dinero ni datos y la dirección es de la propia empresa de transporte. Si no espera ningún paquete, desconfíe."
+    },
+    {
+      "id": "q09",
+      "set": "quiz",
+      "quiz_order": 9,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de la Seguridad Social, pago de 345,76 €): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "Seguridad Social <pagos@seg-social-tramites.top>",
+      "subject": "Tiene derecho a un pago",
+      "body": "[[generic_greeting|Estimado usuario]]:\n\nNuestro sistema de gestión de facturas indica que [[unexpected_money|tiene un reembolso de 345,76 euros]] a su favor.\n\nPara tramitar el pago, [[sensitive_data|indique su nombre completo, su DNI y su número de cuenta]] en el formulario:\n\n[[suspicious_link|www.seg-social-tramites.top/reembolso]]\n\nTesorería General de la Seguridad Social",
+      "feedback": "Le piden su DNI y su número de cuenta en un formulario para cobrar un «reembolso». La Seguridad Social no avisa de pagos así, y con esos datos pueden suplantar su identidad. Fíjese también en el remitente: termina en .top."
+    },
+    {
+      "id": "q10",
+      "set": "quiz",
+      "quiz_order": 10,
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de ING, subsidio de 4.885 €): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "ING <ayudas@ing-clientes-ayuda.xyz>",
+      "subject": "Subsidio del Gobierno disponible",
+      "body": "[[generic_greeting|Estimado cliente]]:\n\nLe comunicamos que cumple los requisitos para recibir un subsidio del Gobierno de 4.885 €.\n\n[[urgency|Solicítelo hoy mismo o la ayuda será cancelada]].\n\nPara solicitarlo, acceda con sus claves de banca en línea:\n\n[[suspicious_link|www.ing-clientes-ayuda.xyz/subsidio]]\n\nEl equipo de ING",
+      "feedback": "Un banco no reparte ayudas del Gobierno por correo. La prisa («hoy mismo») y una dirección que no es ing.es son las señales. Compárelo con el correo de ING del ejercicio 2: aquel solo informaba y no le pedía nada."
+    },
+    {
+      "id": "d01",
+      "set": "development",
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de Correos, 2,99 €): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "Correos <info@paquete-correos.top>",
+      "subject": "Tiene un paquete esperando la entrega",
+      "body": "[[generic_greeting|Estimado cliente]]:\n\nSu paquete está esperando la entrega. Para recibirlo, [[unexpected_money|abone la tasa de aduana de 2,99 €]] en el siguiente enlace:\n\n[[suspicious_link|www.paquete-correos.top/tasa]]\n\nGracias,\nCorreos"
+    },
+    {
+      "id": "d02",
+      "set": "development",
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (caso del 03-09-2025): https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/informacion-casos-phishing/2025.html",
+      "sender": "AGENCIA TRIBUTARIA <no-reply@gps-tracker-avisos.in>",
+      "subject": "Reembolso AGENCIA TRIBUTARIA",
+      "body": "[[generic_greeting|Estimado contribuyente]]:\n\nTras el último cálculo anual de su actividad fiscal, se ha determinado que [[unexpected_money|tiene un reembolso de 263 €. Solicite]] el abono rellenando el formulario:\n\n[[suspicious_link|https://reembolso-agenciatributaria.click/formulario]]\n\nAgencia Tributaria"
+    },
+    {
+      "id": "d03",
+      "set": "development",
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación de DHL, 1,99 USD): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "DHL Express <envios@dhl-seguimiento.xyz>",
+      "subject": "Su paquete está en camino",
+      "body": "Hola:\n\nSu paquete está en la carretera, pero no podremos entregarlo hasta que se completen los [[unexpected_money|gastos de envío. Pague 1,99 €]] para confirmar la entrega.\n\n[[urgency|En 24 horas el envío será devuelto]].\n\n[[suspicious_link|www.dhl-seguimiento.xyz/pago]]"
+    },
+    {
+      "id": "d04",
+      "set": "development",
+      "label": "phishing",
+      "source": "adaptado de una campaña real documentada (suplantación del Ministerio del Interior, multa no pagada): https://maldita.es/malditobulo/20210209/casos-de-phishing-pandemia-coronavirus-covid-19/",
+      "sender": "Ministerio del Interior <multas@interior-gob-avisos.top>",
+      "subject": "Multa no pagada",
+      "body": "Buenos días:\n\nLe comunicamos que tiene una multa de tráfico no pagada dirigida a usted o a su vehículo.\n\n[[urgency|Si no la abona en 48 horas, se aplicará una sanción]] adicional.\n\nPara ver la notificación, descárguela aquí:\n[[suspicious_link|www.interior-gob-avisos.top/notificacion]]"
+    },
+    {
+      "id": "d05",
+      "set": "development",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "ING <ing@ing.es>",
+      "subject": "Extracto de tu tarjeta de crédito",
+      "body": "Hola, Carmen:\n\nYa puedes echarle un ojo a las compras que has realizado con tu tarjeta de crédito en octubre. El total que debes abonar es de 302,13 €; cargaremos este importe en tu cuenta el próximo día 5 de noviembre.\n\nComo siempre, podrás ver todos los detalles de tu extracto entrando en tu Área Clientes.\n\nQue tengas un buen día,\nEl equipo de ING\n\nIMPORTANTE: No respondas a este correo. Recuerda que en ING nunca te pediremos por email que nos envíes tus datos personales ni tus claves."
+    },
+    {
+      "id": "d06",
+      "set": "development",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "N26 <noreply@n26.com>",
+      "subject": "Restablece tu contraseña",
+      "body": "Hola, Antonio:\n\nAquí está el enlace que has solicitado para restablecer tu contraseña. Haz clic abajo para restablecer tu contraseña para tener acceso a tu cuenta.\n\nEste enlace será válido durante 5 minutos. ¿Necesitas uno nuevo? Ningún problema. Solo tienes que pedir otro restablecimiento en nuestra página de inicio de sesión.\n\nSi no has solicitado una contraseña nueva, inicia un chat con nuestro equipo de atención al cliente.\n\nRecuerda que desde N26 nunca te pediremos que nos proporciones información personal fuera de la app."
+    },
+    {
+      "id": "d07",
+      "set": "development",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Klarna <noreply-es@klarna.es>",
+      "subject": "Ya puedes cobrar tu reembolso",
+      "body": "¡Hola, Carmen! Tienes un reembolso de 98,79 € de la tienda listo para cobrar en la app de Klarna.\n\nReembolso: 98,79 €\nDisponible en: Saldo Klarna\n\nSi no quieres descargarte la app ahora, puedes verlo desde el navegador.\n\n¿Has recibido un email que podría ser un intento de phishing? Puedes reportar emails sospechosos a través de nuestro formulario online."
+    },
+    {
+      "id": "d08",
+      "set": "development",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado (legítimo con rasgos de fraude)",
+      "sender": "ING <ing@ing.es>",
+      "subject": "Tu cuenta te necesita",
+      "body": "Actualiza tu DNI/NIE para seguir usando tu cuenta con normalidad\n\nAntonio, sabemos que los trámites de bancos son una lata. Pero esto es importante y necesitamos que le dediques unos minutos cuanto antes.\n\nNecesitamos que nos envíes tu DNI/NIE actualizado. Entra en tu app o web de ING y te explicamos cómo hacerlo.\n\nComo banco tenemos la obligación legal de mantener los datos y documentos actualizados de todos nuestros clientes. Si no los envías dentro del plazo, tu cuenta quedaría bloqueada.\n\nOjo con el fraude: Nunca te pediremos tus claves por email o SMS."
+    },
+    {
+      "id": "d09",
+      "set": "development",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado (legítimo con rasgos de fraude)",
+      "sender": "PayPal <servicio@paypal.es>",
+      "subject": "Tu cuenta PayPal se cerrará",
+      "body": "Hola, Carmen:\n\n[[urgency|Tu cuenta PayPal se cerrará en 90 días]].\n\nHemos notado que no has iniciado sesión en tu cuenta PayPal en más de 3 años. Como medida de seguridad y cumplimiento, hemos aplicado una restricción en tu cuenta y se cerrará en un plazo de 90 días. Ya no podrás realizar transacciones con esta cuenta, pero podrás iniciar sesión para consultar tu historial hasta que se cierre.\n\nPayPal se compromete a evitar los correos electrónicos fraudulentos. Los correos electrónicos de PayPal siempre contienen su nombre completo."
+    },
+    {
+      "id": "d10",
+      "set": "development",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado (legítimo con rasgos de fraude)",
+      "sender": "Pepper <no-reply@email.pepperfinance.es>",
+      "subject": "Pepper - Información relevante de seguridad",
+      "body": "[[generic_greeting|Estimado cliente]]:\n\nLe informamos de que hemos detectado un acceso no autorizado que ha afectado a determinados datos personales suyos tratados por Pepper. Lamentamos lo ocurrido.\n\nLa investigación ha confirmado que no se ha accedido a ninguna información sobre medios de pago.\n\nPor precaución, le recomendamos:\n- No facilitar contraseñas, códigos de verificación ni datos bancarios en respuesta a comunicaciones inesperadas.\n- No abrir enlaces ni archivos adjuntos de mensajes que le generen dudas.\n\nAtentamente,\nPepper"
+    },
+    {
+      "id": "d11",
+      "set": "development",
+      "label": "ambiguous",
+      "source": "real: aportado por el autor, anonimizado",
+      "sender": "Laura M. <laura@seleccion-talento.example>",
+      "subject": "Seguimiento de mi mensaje anterior",
+      "body": "Estimado Antonio:\n\nEspero que te vaya bien.\n\nQuería volver a ponerme en contacto contigo en relación con mi mensaje anterior sobre tu experiencia en desarrollo de software.\n\nMe gustaría saber qué es lo que buscas en tu próximo paso profesional. Tu respuesta me ayudará a centrarme en oportunidades que se ajusten a tu experiencia y a tus objetivos profesionales a largo plazo.\n\nEspero con interés conocer tu opinión."
+    }
+  ]
+}

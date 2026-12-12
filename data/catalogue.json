@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "signals": [
+    {
+      "id": "urgency",
+      "name": "Prisa o amenaza",
+      "short_explanation": "Le meten prisa para que no se pare a pensar.",
+      "explanation": "Los correos fraudulentos suelen meter prisa o amenazar con algo malo, como bloquear la cuenta o poner una multa, para que usted actúe sin pensar. Las organizaciones serias no le obligan a decidir en unos minutos.",
+      "example": "Su cuenta será bloqueada en 24 horas si no verifica sus datos.",
+      "recommendation": "No responda con prisa. Llame a la organización por su teléfono oficial.",
+      "limitations": "Algunos avisos legítimos también ponen plazos.",
+      "detects": "Un plazo o una presión de tiempo junto a una consecuencia negativa.",
+      "does_not_detect": "Fechas sin consecuencia o la palabra urgente sola.",
+      "known_false_positives": "Avisos reales de caducidad de tarjeta o de plazos de impuestos.",
+      "known_false_negatives": "Presión sutil sin palabras clave.",
+      "rules": [
+        {
+          "id": "urgency-1",
+          "type": "keyword",
+          "description": "Frases que ya incluyen un plazo y una amenaza.",
+          "patterns": [
+            "último aviso",
+            "ultima oportunidad",
+            "de lo contrario"
+          ]
+        },
+        {
+          "id": "urgency-2",
+          "type": "regex",
+          "description": "Un plazo cerca de una consecuencia negativa, en cualquier orden.",
+          "patterns": [
+            "(?:en (?:las proximas |menos de )?\\d+ ?(?:horas?|h\\b)|hoy mismo|inmediatamente|de inmediato|en \\d+ dias?|plazo de \\d+ (?:horas|dias)|antes del? \\d+)[^\\n]{0,90}?(?:bloquead[ao]s?|suspendid[ao]s?|cerrad[ao]s?|cancelad[ao]s?|eliminad[ao]s?|desactivad[ao]s?|devuelt[ao]s?|perdera|perderas|multa|sancion|recargo|denuncia)",
+            "(?:(?:su|tu|la|el) (?:cuenta|tarjeta|acceso|suscripcion|servicio|linea|paquete|pedido|buzon|correo|contrasena|perfil) )?(?:(?:sera|seran|quedara|ha sido|han sido) (?:bloquead[ao]s?|suspendid[ao]s?|cerrad[ao]s?|cancelad[ao]s?|eliminad[ao]s?|desactivad[ao]s?|devuelt[ao]s?)|se (?:bloqueara|suspendera|cerrara|cancelara|eliminara|desactivara)|(?:perdera|perderas) (?:el |su |tu )?acceso)[^\\n]{0,90}?(?:en (?:las proximas |menos de )?\\d+ ?(?:horas?|h\\b)|hoy|manana|inmediatamente|de inmediato|en \\d+ dias?)",
+            "(?:(?:su|tu|la|el) (?:cuenta|tarjeta|acceso|suscripcion|servicio|linea|paquete|pedido|buzon|correo|contrasena|perfil) )?(?:caduca|caducara|expira|expirara|vence) (?:hoy|manana|en \\d+ horas?)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensitive_data",
+      "name": "Petición de datos privados",
+      "short_explanation": "Le piden una contraseña, un código o los datos de su tarjeta.",
+      "explanation": "Ningún banco ni organismo serio le pide por correo su contraseña, su PIN o los datos completos de su tarjeta. Si un correo se los pide, desconfíe.",
+      "example": "Confirme su contraseña y su número de tarjeta para mantener su cuenta activa.",
+      "recommendation": "No conteste nunca con datos privados. Si tiene dudas, llame a la organización por su teléfono oficial.",
+      "limitations": "Si el correo solo le lleva a una página sin nombrar los datos, esta señal no lo detecta.",
+      "detects": "Que le pidan («confirme», «introduzca», «facilite», «verifique», «actualice», «envíe») un dato privado: contraseña, PIN, clave, código, número de tarjeta, CVV, DNI o cuenta bancaria.",
+      "does_not_detect": "Datos sensibles sin petición, especialmente negaciones («nunca le pediremos su contraseña»), o peticiones de datos no sensibles, como un nombre para una entrega.",
+      "known_false_positives": "Correos reales de restablecimiento de contraseña que usted ha pedido.",
+      "known_false_negatives": "Peticiones que solo le envían a un formulario («acceda para verificar su identidad») sin nombrar los datos.",
+      "rules": [
+        {
+          "id": "sensitive-1",
+          "type": "regex",
+          "description": "Un verbo de petición, de usted o de tú, seguido de cerca por un dato sensible. No cuenta si la frase es una negación.",
+          "patterns": [
+            "\\b(?:confirme|confirma|confirmar|introduzca|introduce|introducir|facilite|facilita|facilitar|verifique|verifica|verificar|actualice|actualiza|actualizar|envie|envia|enviar|indique|indica|proporcione|proporciona|responda con|responde con)\\b[^\\n.]{0,80}?(?:contrasena|\\bpin\\b|\\bclaves?\\b|codigo (?:de seguridad|de verificacion|sms|que ha recibido|que has recibido|recibido)|numero de (?:su |tu )?tarjeta|datos de (?:su |tu )?tarjeta|tarjeta de (?:credito|debito)|\\bcvv\\b|\\bdni\\b|numero de cuenta|cuenta bancaria|datos bancarios|datos de pago)"
+          ],
+          "unless_before": "\\b(?:nunca|jamas|no le pediremos|no te pediremos|no le pedira|no te pedira)\\b"
+        }
+      ]
+    },
+    {
+      "id": "suspicious_link",
+      "name": "Enlace sospechoso",
+      "short_explanation": "La dirección del enlace tiene algo raro.",
+      "explanation": "Los estafadores usan direcciones que imitan a las oficiales: añaden palabras, usan números o terminaciones raras. Antes de pulsar, mire bien a dónde lleva el enlace.",
+      "example": "Acceda a www.bbva-seguridad-clientes.top para desbloquear su cuenta.",
+      "recommendation": "No pulse el enlace. Escriba usted mismo la dirección oficial en el navegador.",
+      "limitations": "Si el enlace está escondido detrás de un texto, al copiar el correo se pierde y no se puede analizar.",
+      "detects": "Direcciones escritas en el texto hechas de números en vez de un nombre, enlaces acortados, el nombre de una organización conocida mezclado con otras palabras o terminaciones poco habituales (.top, .xyz, .click).",
+      "does_not_detect": "Enlaces escondidos detrás de un texto, que se pierden al pegar, ni si una página es realmente maliciosa.",
+      "known_false_positives": "Enlaces acortados en correos legítimos o terminaciones poco comunes pero legales.",
+      "known_false_negatives": "Enlaces que no se ven en el texto pegado o direcciones elegidas con cuidado para parecer legítimas («atencion-online.com»).",
+      "rules": [
+        {
+          "id": "link-1",
+          "type": "url",
+          "description": "Comprobaciones sobre cada dirección escrita en el texto.",
+          "patterns": [
+            "ip",
+            "shortener",
+            "brand_mix",
+            "rare_tld"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generic_greeting",
+      "name": "Saludo genérico",
+      "short_explanation": "El saludo no lleva su nombre.",
+      "explanation": "Su banco sabe cómo se llama usted. Un saludo impersonal como «Estimado cliente» al principio del correo puede indicar que se ha enviado a miles de personas. Pero al revés no funciona: que el correo diga su nombre no lo hace fiable, porque algunos estafadores lo conocen.",
+      "example": "Estimado cliente: hemos detectado un problema con su cuenta.",
+      "recommendation": "Busque otras señales, porque esta por sí sola no prueba nada.",
+      "limitations": "Muchos boletines legítimos también saludan así.",
+      "detects": "Un saludo impersonal al principio del correo: «Estimado cliente», «Querido usuario».",
+      "does_not_detect": "Saludos con su nombre ni saludos en mitad del texto.",
+      "known_false_positives": "Muchos boletines legítimos.",
+      "known_false_negatives": "Correos fraudulentos personalizados, en los que el atacante conoce su nombre.",
+      "rules": [
+        {
+          "id": "greeting-1",
+          "type": "regex",
+          "description": "Saludo impersonal en los primeros caracteres del texto.",
+          "max_start": 80,
+          "patterns": [
+            "(?:estimad[oa]|querid[oa]|apreciad[oa])(?: ?/ ?a)?(?:s)? (?:client[ea]s?|usuari[oa]s?|titular|contribuyente|abonad[oa])(?: ?/ ?a)?\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unexpected_money",
+      "name": "Dinero inesperado o pequeño pago",
+      "short_explanation": "Le prometen dinero o le piden un pago pequeño.",
+      "explanation": "Un premio que no esperaba, una devolución sorpresa o un paquete retenido por «una pequeña tasa» son ganchos habituales. Casi siempre, el premio no existe: lo que buscan es su dinero o sus datos.",
+      "example": "Hacienda le sale a devolver 154,30 €. Confirme su cuenta para recibir el ingreso.",
+      "recommendation": "Compruébelo en la página oficial y no pague nunca desde un enlace.",
+      "limitations": "No detecta ofertas sin una cantidad concreta.",
+      "detects": "Devoluciones o premios («Hacienda le sale a devolver», «ha ganado») o pequeños pagos para liberar un paquete o mantener un servicio («pague 1,99 €», «tasa de aduana»), junto a una cantidad o una petición de pago.",
+      "does_not_detect": "Cantidades sin premio, devolución ni tasa. Por ejemplo: facturas.",
+      "known_false_positives": "Avisos reales de paquetería, de devoluciones de impuestos o de reembolsos de tiendas que piden revisar los datos.",
+      "known_false_negatives": "Ofertas sin una cantidad concreta o estafas con palabras poco habituales.",
+      "rules": [
+        {
+          "id": "money-1",
+          "type": "regex",
+          "description": "Un premio o una devolución cerca de una cantidad o de una petición. Con una devolución o un reembolso, la petición puede ir en el párrafo siguiente.",
+          "patterns": [
+            "(?:le sale a devolver|sale a devolver|ha ganado|ha sido (?:seleccionad[oa]|elegid[oa])|ha resultado ganador|su premio|un premio)[^\\n]{0,120}?(?:\\d+(?:[.,]\\d{1,2})? ?(?:€|eur\\b|euros?)|confirme|confirma|reclame|reclama|reclamar|solicite|solicita|ingrese|verifique|verifica|indique|introduzca|facilite)",
+            "(?:devolucion (?:pendiente|a su favor|de \\d)|reembolso (?:pendiente|de \\d|a su favor)|tiene (?:un|una) (?:reembolso|devolucion))(?:.|\\n){0,160}?(?:confirme|confirma|reclame|reclama|reclamar|solicite|solicita|ingrese|verifique|verifica|indique|introduzca|facilite)"
+          ]
+        },
+        {
+          "id": "money-2",
+          "type": "regex",
+          "description": "Un pago pequeño para liberar un paquete o mantener un servicio.",
+          "patterns": [
+            "(?:tasas? de aduanas?|gastos de (?:envio|gestion|aduanas?)|tarifa de (?:envio|aduanas?|entrega)|pago pendiente|importe pendiente)[^\\n]{0,90}?(?:\\d+[.,]\\d{2} ?(?:€|eur\\b|euros?)?|pague|paga\\b|abone|abona\\b|abonar|pagar)",
+            "\\b(?:pague|paga|abone|abona|pagar|abonar)(?: solo| unicamente| tan solo)?(?: la tasa de| el importe de| los gastos de)? ?\\d+[.,]\\d{2} ?(?:€|eur\\b|euros?)(?:[^\\n.]{0,30}?(?:gastos|tasa|envio|aduana))?"
+          ]
+        }
+      ]
+    }
+  ]
+}

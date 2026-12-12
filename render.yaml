@@ -1,0 +1,28 @@
+# Blueprint for Render
+services:
+  - type: web
+    name: phishing-web-api
+    runtime: python
+    region: frankfurt       
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT --no-access-log
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ALLOWED_ORIGINS   # address web application
+        sync: false
+
+  - type: web
+    name: phishing-web
+    runtime: static
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL      # address API
+        sync: false
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
