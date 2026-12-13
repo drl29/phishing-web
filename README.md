@@ -57,4 +57,4 @@ I included [render.yaml](render.yaml) to deploy the API and the static website
 on Render. Set `ALLOWED_ORIGINS` on the API to the address of the website, and
 `VITE_API_URL` on the website to the address of the API. 
 
-Public URL pending deployment.
+You can try it at https://phishing-web-4d07.onrender.com.
