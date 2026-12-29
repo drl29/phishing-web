@@ -204,10 +204,190 @@
       "id": "d11",
       "set": "development",
       "label": "ambiguous",
-      "source": "real: aportado por el autor, anonimizado",
+      "source": "real: buzón propio, anonimizado y abreviado",
       "sender": "Laura M. <laura@seleccion-talento.example>",
       "subject": "Seguimiento de mi mensaje anterior",
       "body": "Estimado Antonio:\n\nEspero que te vaya bien.\n\nQuería volver a ponerme en contacto contigo en relación con mi mensaje anterior sobre tu experiencia en desarrollo de software.\n\nMe gustaría saber qué es lo que buscas en tu próximo paso profesional. Tu respuesta me ayudará a centrarme en oportunidades que se ajusten a tu experiencia y a tus objetivos profesionales a largo plazo.\n\nEspero con interés conocer tu opinión."
+    },
+    {
+      "id": "e01",
+      "set": "evaluation",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Steam <noreply@steampowered.com>",
+      "subject": "Tu solicitud de reembolso ha sido recibida",
+      "body": "Hola, antonio_g:\n\n¡Tu solicitud de reembolso ha sido recibida!\nEstamos revisando tu solicitud de reembolso y nos pondremos en contacto contigo lo antes posible.\n\nMewgenics\nComprado el 29 DIC\n[[unexpected_money|Solicitud de reembolso: 20,29€]] a tu Cartera de Steam + Tarjeta de pago\n\nLas solicitudes se examinan caso por caso y normalmente no se aceptan para compras de productos publicados con más de 14 días antigüedad, o si el producto adquirido acumula más de 2 horas de tiempo de juego.\n\n¿No fuiste tú? Si no has solicitado este reembolso, te recomendamos que cambies tu contraseña de Steam y que revises la seguridad de tu cuenta.\n\nPuedes cancelar la solicitud antes de que se revise o ver tu solicitud de reembolso desde la página de solicitud de reembolsos.\n\nEl equipo de Soporte de Steam"
+    },
+    {
+      "id": "e02",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Lefties <lefties@news.lefties.com>",
+      "subject": "Punto y abrigos: así se actualiza el armario de invierno",
+      "body": "Abrigos de paño, efecto piel y prendas de punto\n\nLAS PRENDAS QUE DEFINEN EL ESTILO CASUAL DEL MOMENTO\n\n¿Una combinación que siempre funciona en los días fríos? Un buen abrigo y un jersey de punto. Abrigos largos de paño y diseños efecto piel se combinan con jerséis de cuello alto y redondo en The New Winter Uniform.\n\nCOMPRAR AHORA\n\nENVÍO GRATUITO A TIENDA\nDEVOLUCIÓN GRATUITA EN TIENDAS (Hasta 30 días)\n\nPara darte de baja, haz click aquí. Para cualquier otra consulta, por favor, accede al apartado Contacto de nuestra web."
+    },
+    {
+      "id": "e03",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Volotea <volotea@newsletter.volotea.com>",
+      "subject": "Desde 19€, empieza a planear tu 2027",
+      "body": "Elige dónde empieza tu año viajero\n\nOferta válida para reservas realizadas exclusivamente en www.volotea.com o en la app de Volotea y sujeta a disponibilidad de plazas limitadas. Precio por pasajero y trayecto, tasas incluidas. Servicios adicionales no incluidos.\n\nPara reservas realizadas hasta el 31 de diciembre de 2026 (inclusive) para vuelos de Volotea del 1 de enero al 30 de abril de 2027.\n\nPara darte de baja de esta newsletter, haz clic aquí.\n©2026 Volotea"
+    },
+    {
+      "id": "e04",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Vivaticket <info.es@vivaticket.com>",
+      "subject": "🔥 Antonio García, ¡consigue ya tus entradas para darlo todo con Juan Magan en Alicante!",
+      "body": "¡Hazte ya con tu entrada para disfrutar de Juan Magán en Alicante! 🎫\n\nHola, Antonio García. ¿Qué te parecería disfrutar del mejor Electrolatino el próximo 15 de enero, en Alicante, junto a Juan Magán?\n\nPLANAZO GARANTIZADO 😏\nSi te parece un planazo, ¡ya puedes conseguir tus entradas y disfrutar como nunca!\n\n¡Hazte ya con tus entradas pulsando en la imagen o en el botón, y disfruta de un día irrepetible en Alicante el próximo 15 de enero!\n\n¡QUIERO ENTRADAS!\n\nEstamos aquí para ayudarte. Si tienes alguna pregunta puedes enviarnos un correo electrónico a info.es@vivaticket.com.\n\nSi deseas dejar de recibir estas comunicaciones, puedes hacer click aquí.\nwww.vivaticket.com"
+    },
+    {
+      "id": "e05",
+      "set": "evaluation",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Audible <noreply@mail.audible.es>",
+      "subject": "0,99 €/mes durante los 3 primeros meses",
+      "body": "Audiolibros que te encantarán. Podcasts que te engancharán.\n\n0,99 € al mes durante los 3 primeros meses\n\nEstas fiestas, disfruta de grandes historias por menos y descubre relatos que te llegarán al corazón. Suscríbete ahora y disfruta de los tres primeros meses por solo 0,99 €/mes. ¡No te pierdas la mejor oferta del año!\n\nEmpieza a ahorrar\nSe renueva automáticamente por 9,99 €/mes después de 3 meses. Cancela mensualmente.\n\nEsta oferta solo es válida hasta 28 diciembre 2026 23:59 CET. Después del periodo promocional de 3 meses, la suscripción a Audible Premium se renovará automáticamente a la tarifa habitual de 9,99 euros / mes que se cargará en la tarjeta de crédito registrada en su cuenta Audible."
+    },
+    {
+      "id": "e06",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "AllTrails <no-reply@email.alltrails.com>",
+      "subject": "¿Cómo saldremos al aire libre en 2027? 🤔",
+      "body": "Descúbrelo en nuestro informe AllTrails de lo más popular de 2027\n\nInforme AllTrails de lo más popular\nDescubre qué está marcando el rumbo de las actividades al aire libre para 2027. Lo que millones de personas vivieron en AllTrails este año y lo que esperamos ver más.\nLeer el informe\n\n¿Los siguientes grandes destinos de Europa? Albania y Montenegro. En lo que respecta a las búsquedas de rutas, estas dos se hicieron con los primeros puestos el año pasado.\nLeer más\n\nTú controlas lo que recibes. Gestiona tus preferencias de correo electrónico en cualquier momento o anula tu suscripción."
+    },
+    {
+      "id": "e07",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "Nothing Technology <noreply@m.nothing.tech>",
+      "subject": "¿No te han regalado lo que querías?",
+      "body": "¿No te han regalado lo que querías?\nAún estás a tiempo de ahorrar hasta un 20% en dispositivos de Nothing.\n\nPapá Noel te ha fallado. La paga extra de Navidad brilla por su ausencia. Y tu familia ha decidido improvisar, a pesar de tu detallada lista de regalos. Pero aún estás a tiempo de darte un capricho. Ahorra hasta un 20% en dispositivos de Nothing.\n\nCOMPRAR AHORA\nLas ofertas terminan el 10 de enero.\n\nSi tienes alguna pregunta o necesitas ayuda, estamos aquí para lo que necesites. El equipo de Nothing"
+    },
+    {
+      "id": "e08",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado",
+      "sender": "UNIQLO <noreply-eu@uniqlo.eu>",
+      "subject": "Tu código QR para tu devolución en UNIQLO 0720000000000000000-1234567",
+      "body": "Hola Antonio!\nTe adjuntamos el código QR de devolución del pedido 0720000000000000000-1234567.\nPresente este código QR en su sucursal más cercana de SEUR, donde podrán imprimir su etiqueta de envío de devoluciones. Para evitar retrasos, por favor, elimina o tapa tu dirección de entrega original.\nAsegúrate de retirar o cubrir la etiqueta de envío original antes de devolver el paquete.\nLa etiqueta de devolución caducará en un plazo de 28 días.\n\n¿No se muestra el código QR?\nSi tu código QR no se carga, comprueba la configuración de tu email y selecciona \"Descargar imágenes\" o \"Mostrar imágenes\".\n\nDETALLES DE LA DEVOLUCIÓN\nN° de pedido: 0720000000000000000-1234567\nServicio de la devolución: SEUR"
+    },
+    {
+      "id": "e09",
+      "set": "evaluation",
+      "label": "ambiguous",
+      "source": "real: buzón propio, anonimizado y abreviado (legítimo con rasgos de fraude)",
+      "sender": "SEUR <infoenvios@mail.seur.info>",
+      "subject": "🚚 ¡Antonio García, tu envío de UNIQLO está en reparto!",
+      "body": "Si no puedes visualizar correctamente este mensaje, pincha aquí.\n\n¡Hola, Antonio García!\nEn camino - En reparto - Entregado\nSe entregará HOY de 10:30 a 11:30 horas\n\nGestiona tu entrega\nTu envío 1000000 de Uniqlo en Calle Mayor 1, 28001 Madrid\nPuedes realizar cambios hasta una hora antes del inicio de la franja horaria estimada de entrega\n\nMás información en SEUR.com\n\nLa información que contiene este correo electrónico es confidencial, dirigiéndose exclusivamente al destinatario mencionado en el encabezamiento."
+    },
+    {
+      "id": "e10",
+      "set": "evaluation",
+      "label": "legitimate",
+      "source": "real: buzón propio, anonimizado y abreviado (legítimo con rasgos de fraude)",
+      "sender": "General Optica <info@e.generaloptica.es>",
+      "subject": "¡General Optica te desea una FELIZ NAVIDAD!",
+      "body": "GENERAL OPTICA\nESTE AÑO SOLO LE HEMOS PEDIDO UNA COSA A PAPÁ NOEL: QUE VENGA\n\nQuerido Papá Noel:\nLlevas 300 años con las mismas gafas.\nEs innegable que la montura te ha salido buenísima. Pero, viendo la cantidad de gente que pide una cosa y recibe otra, en cuanto a que sigas viendo bien con ellas…, tenemos nuestras dudas.\nNo dudamos de tu profesionalidad; simplemente nos preocupa tu salud visual.\nPero creemos que una pequeña revisión de la vista nos dejaría a todos mucho más tranquilos.\nCuenta con nosotros.\nFelices fiestas.\n\nSi ya no quiere recibir nuestros mensajes y si desea desuscribirse de nuestra lista de correos, pulse aquí"
+    },
+    {
+      "id": "e11",
+      "set": "evaluation",
+      "label": "ambiguous",
+      "source": "real: campaña recogida por INCIBE (captura de su aviso), transcrita tal cual y anonimizada",
+      "sender": "DGT Inicio <oculto@fab.mil.br>",
+      "subject": "El proceso de gestión de su expediente sigue en curso,",
+      "body": "Hola, Antonio García\n\nHemos insistido en nuestra solicitud en diferentes ocasiones, pero seguimos a la espera de una respuesta respecto al expediente.\n\n👉 [Revisar el expediente]\n\nMuchas gracias por su pronta respuesta. Si tiene alguna pregunta, nuestro equipo de atención al cliente estará encantado de ayudarle.\n\nSaludos,\nDepartamento de Tránsito y Sanciones\nAgencia Gubernamental"
+    },
+    {
+      "id": "e12",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: campaña recogida por INCIBE, transcrita tal cual y anonimizada",
+      "sender": "\"Dirección General de Tráfico (DGT)\" <oculto@fajnoty.sk>",
+      "subject": "Último recordatorio antes del recargo de su multa - Expediente n.º779815",
+      "body": "Estimado/a Antonio García\n\nA pesar de varios intentos de comunicación, hasta la fecha no hemos recibido el pago de su multa. Por ello, el importe inicial de 100,00 € ha sido incrementado a 200,00 €.\n\n[[urgency|Si no recibimos su pago dentro de las 24 horas siguientes a este mensaje, el importe se incrementará automáticamente a 400,00 €]].\n\nAcceder a su expediente\n\nRealizando el pago hoy a través de nuestro sitio web seguro, [[unexpected_money|podrá beneficiarse de un reembolso del incremento]] en un plazo de 12 horas tras la transacción.\n\nPara cualquier duda o asistencia, nuestro servicio de atención al cliente está a su disposición.\n\nAtentamente,\n\nDirección General de Tráfico (DGT)\n\nReferencia : C6E02FDC-BE26-CDF4-99E03BF1A3720392"
+    },
+    {
+      "id": "e13",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: campaña recogida por INCIBE, transcrita tal cual y anonimizada",
+      "sender": "Agencia Tributaria <agente@agenciatributaria.com>",
+      "subject": "Impuesto a devolver GOBIE4454",
+      "body": "[[generic_greeting|Estimado contribuyente]],\n\nMandamos este e-mail para dar a conocer lo siguiente:\nDespués del último cálculo sobre las actividades fiscales, hemos decidido que [[unexpected_money|le coresponde un reembolso del impuesto en valor de 384,56 €]].\n\nPara recibir dicho reembolso, completar y mandar el formulario del impuesto a devolver.\n\nPulsar aqui para acceder al reembolso. »"
+    },
+    {
+      "id": "e14",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 9a30badc2ce1, 11/06/2024",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "Atención: Tiene un paquete que no ha sido recibido",
+      "body": "Elija la dirección, el día y la hora que más le convengan. [[urgency|Ahora dispone de 48 horas ENTREGA DEL PAQUETE SUSPENDIDO]] Tienes (1) paquete en espera de entrega. Usa tu código para rastrearlo y recibirlo. Programa tu entrega y suscríbete a nuestro calendario de notificaciones para evitar que esto suceda ¡otra vez! Su código de seguimiento FR78152044Z Programa tu entrega Esperamos que disfrutes recibiendo este mensaje. Sin embargo, si prefieres no recibir correos electrónicos en el futuro, por favor haz clic aquí para darte de baja."
+    },
+    {
+      "id": "e15",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 1ee1d10e8533, 12/01/2024",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "IMPORTANTE0112M",
+      "body": "Buenos días, Se requiere su atención urgente [[unexpected_money|como beneficiario relativo a una cantidad de depósito a plazo fijo invertida por mi difunto cliente]]. Si están interesados en iniciar la solicitud de liberación, por favor confirmen sus nombres completos y reenvíenme este mensaje a mi correo electrónico privado: servicio.urgente@fideicomiso-seguro.com Saludos, Sr. Andrew Carter"
+    },
+    {
+      "id": "e16",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro c13014b4c503, 05/06/2025",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "Tiene nuevos mensajes",
+      "body": "[[generic_greeting|Hola, ricardo@empresa.ficticia.com]]:\n\nUsted tiene nuevas notificaciones importantes de servicio relacionadas con su correo electrónico que requieren su atención inmediata. Se requiere que siga los pasos necesarios usando el siguiente botón.\n\nLeer este mensaje\n\nEstamos trabajando constantemente para prestarle un excelente servicio en todas nuestras redes. [[urgency|Si no sigue los pasos, podría estar en riesgo de perder todos sus mensajes]].\n\nAtentamente, Equipo de servicios de correo ="
+    },
+    {
+      "id": "e17",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 3a3831fa814c, 04/03/2025",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "Ezequiela Miguelina ! - ¡FELICIDADES! ¡Eres el afortunado ganador en línea de una nueva entrada al Sorteo Caja Misteriosa Shein!  , ID#6950",
+      "body": "Solo te tomará un minuto recibir este fantástico premio. SHEIN El último modelo para ganar [[unexpected_money|Has sido seleccionado para GANAR una Caja Misteriosa de Shein]] ¡Felicidades! Has sido elegido para participar en nuestro programa de fidelidad GRATIS. Solo te tomará un minuto recibir este fantástico premio. Haz clic para comenzar Si no deseas seguir recibiendo estos correos electrónicos, puedes darte de baja haciendo clic aquí o escribiéndonos."
+    },
+    {
+      "id": "e18",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 672a2049a060, 04/03/2025",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "Descubre el regalo perfecto para tu seguridad en la carretera",
+      "body": "Si no puedes leer el mensaje correctamente, haga clic aquí . A d v e r t i s e m e n t A d v e r t i s e m e n t Ezmpiezsa el viaoje con un regnalon en tu sewguros El rengalon de 50 € no está apnlicadwo en el pruecion fisnal.u [[unexpected_money|El reganloñ de 50 € se reiembolnsarám en el plrazo de 45 días]] decsde la conmtrataaciósn y siemwprze que el recirbom esté pargadoz. Esta oferrtao sólo apliicazrá el perimere año a nouevase contmratacriosnes realzizadams ímntegramzentze por inaternetm. Pronmocieón sujemtaa a nomrmass de sucscripwciónn de la Ccompañwía y coindicisonesñ de la pnromocaión. Counsúlitalasz en Link Promoocnión váliedaw hasvta el 3s1/03/m2025 Eñstrá rñeceibrieindvo esstre moenvsaijei puorñquze sre hsa suusecrcitco a uzn paoretacl u ootroo sñeravisciso quuee ocfrceciemñosz nnoszoturovs o usnaa doe nuueestñraos ezmporezsais ansoccizadoasv uctivlizzawndco sñu deiriecscioónz dve ceorzreuo eñleuctmróvniñcoz ricardo.lopez@correo-ficticio.com\n. Eenvaiaondoo UuG (cHauftounigswbeiscohraänektc) cu/oe IvP-vMaenañgevmeñnts #n30c44ñ8 Lauwenberg-Strtr. 12 20857 Breimstad Rñepmreeserntvansteu loegcalc : Martin Schulder Coorurevo eclenctoróaniwcon : soporte@compras-seguras.es\n Parirvañcyñ Puolvicny Sai yea nro dwesmeaa rzeciibniro nzuewstoroc bwoluetñínm doe neotiicñiañs,e heagsa cclivc azquní.a"
+    },
+    {
+      "id": "e19",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 211726dab40a, 01/05/2024",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "ÚLTIMA ALERTA: ¡TODAS TUS FOTOS SERÁN BORRADAS!",
+      "body": "iCloud ® [[unexpected_money|No se pudo intentar realizar el pago al renovar su Suscripción de almacenamiento en la nube]] 0 GB 48.9GB /50 GB No pudimos renovar su almacenamiento de iCloud [[urgency|¡Tus fotos y videos serán eliminados!]] Tu método de pago ha caducado: [[sensitive_data|¡Actualiza tu información de pago!]] Si no tienes suficiente espacio en iCloud, puedes actualizar el plan de almacenamiento LLENA Detalles del pedido: ID de suscripción : 6050403 Producto: Espacio iCloud Fecha de caducidad: 20 Enero 2024 Sin espacio en iCloud, es posible que no pueda almacenar todos sus datos y archivos en el servicio de sincronización de iCloud proporcionado por Apple, que permite a los usuarios almacenar sus datos, como fotos, vídeos, documentos y más, en los servidores de Apple y puede acceder a ellos desde cualquier dispositivo de usuario Actualizar mi pago El equipo de iCloud El Equipo iCloud iCloud es un servicio proporcionado por Apple. Darse de baja Derechos de autor 2024"
+    },
+    {
+      "id": "e20",
+      "set": "evaluation",
+      "label": "phishing",
+      "source": "real: dataset SpaPhish v5 (Mendeley Data, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0), registro 7efb868e8087, 05/09/2025",
+      "sender": "(SpaPhish no incluye el remitente)",
+      "subject": "Aviso de uso indebido de dominio",
+      "body": "[[generic_greeting|Estimado propietario del dominio]]:\nNuestro sistema ha detectado que su dominio: Instituto-ValleCentral.org se utilizó recientemente para enviar correo masivo no solicitado y propagar software malicioso (malware).\nPuede descargar el informe detallado sobre el uso indebido de su dominio junto con la fecha y hora de los incidentes.\nHaga clic aquí\nTambién hemos proporcionado instrucciones detalladas sobre cómo eliminar su dominio de nuestra lista negra.\nDescargue el informe inmediatamente y [[urgency|tome las medidas adecuadas en un plazo de 24 horas, de lo contrario, su dominio será suspendido de forma permanente]].\nTambién existe la posibilidad de llevar a cabo una acción legal dependiendo de la gravedad y la persistencia de su caso de uso indebido.\nTres sencillos pasos:\n\nDescargue su informe de uso indebido.\n\nCompruebe los incidentes de uso indebido de su dominio junto con la fecha y la hora.\n\nTome algunos pasos simples para la prevención y para evitar la suspensión del dominio.\nHaga clic aquí para descargar el informe\nSírvase revisarlo y comuníquese con nosotros.\nAtentamente,\nAdministrador de uso indebido de dominios"
     }
   ]
 }
